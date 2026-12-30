@@ -87,7 +87,7 @@ erDiagram
         nvarchar Anteckning
         datetime2 Skapad
     }
-
+```
 
 ## Ändringar efter den muntliga redovisningen
 
@@ -130,4 +130,3 @@ Jag har lagt till index på de främmande nycklar som används mest i `JOIN`-vil
 
 ### Vad jag skulle förbättra i nästa steg
 I en skarp version skulle jag hantera bokningar via en lagrad procedur (stored procedure) som kontrollerar tidskrockar/överlapp inom en transaktion. Jag skulle också ersätta det unika indexet med ett filtrerat index som ignorerar avbokade besök, samt bygga ut modellen med en betalningstabell och audit-loggning för att spåra vem som läser journalanteckningar.
-
